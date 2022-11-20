@@ -1,0 +1,24 @@
+# 11월 20일(일)
+
+### rjeong, nheo, jiyun, hakim, wochae, salee2
+
+#### 깃헙 레포
+
+- 프론트와 백 커밋이 둘 다 보이면 개발할때 불편할 수 있음
+- 레포 분리해서 개발 후 마지막에 합치는걸로
+- 프론트 : [42arcade.gg.client](https://github.com/42organization/42arcade.gg.client) 의 메인 브랜치 fork한 [42gg_softwave_client](https://github.com/42organization/42gg_softwave_client)에서 개발
+
+#### 기존 API 설계 문서 하단에에 Softwave용 추가
+
+- [API설계 (figma)](https://www.figma.com/file/7404xnl7AFjr8vEmNDU6V0/42gg---API-%EC%84%A4%EA%B3%84?node-id=0%3A1&t=A8YEykGABaMqWKYJ-1)
+  - api 바뀌는 부분은 쌈무그린 배경 / 아닌부분은 재사용
+
+#### 기능 관련 추가 논의된 내용
+
+- 42gg 팀원 상대 고르기 새로고침 횟수 제한
+  - 프론트에서 횟수 제한 : 취소누르고 다시 등록하면 횟수 초기화되서 다시 고를 수 있음
+  - 백에서 남은 횟수 저장 : 횟수를 모두 소진하면 취소하고 다시 등록해도 마지막에 보여졌던 3명을 저장했다가 다시 보여줘야함
+
+- 42gg 팀원은 동시에 여러 경기가 잡히는데 문제가 없는가 ?
+  - 42gg팀원들 = admin
+  - admin은 다음경기 알람 등 뜨지 않게 백에서 막음
